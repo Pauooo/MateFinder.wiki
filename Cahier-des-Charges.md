@@ -3,7 +3,7 @@
 **- QUEL SERA NOTRE MVP ?**
 	
 	Interface
-		landing 		header design/animé 		menu animé	compte utilisateur 	matching 	contenu API pendant matching 	chat
+		* landing 		* header design/animé 		* menu animé	* compte utilisateur 	* matching 	* contenu API pendant matching 	* chat
 	single app page
 
 **- TECH / UX / UI -> USER STORY**
