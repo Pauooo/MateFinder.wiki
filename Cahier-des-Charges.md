@@ -20,7 +20,6 @@ COMPTE RENDU DE REUNION VENDREDI 9 FEVRIER 2018
 		stocker : une ip, email, pseudonyme, pw,
 		tables : user, chatroom,
 		MongoDB / NodeJS,
-		
 		}
 
 - FEATURES ADDITIONNELLES
