@@ -13,26 +13,28 @@
  * single app page
 
 **TECH, UX, UI & USER STORY**
-	
-	+ USER STORY
-		* connexion au site - landing 
-                * identification 
-                * enregistrement (adresse e-mail, pseudo, pw) 
-                * home 
-                * va lancer une recherche 
-                * choix du jeu
-		* validation 
-                * affichage de l’état 
-                * affichage de contenu
-		* recherche 
-                * affichage du résultat de la recherche
-		* rejoindre une chatroom
-		* se déconnecte du site
 
-	+ BACK
-		* stocker : une ip, email, pseudonyme, pw,
-		* tables : user, chatroom,
-		* MongoDB / NodeJS,
++ USER STORY
+
+  * connexion au site - landing 
+  * identification 
+  * enregistrement (adresse e-mail, pseudo, pw) 
+  * home 
+  * va lancer une recherche 
+  * choix du jeu
+  * validation 
+  * affichage de l’état 
+  * affichage de contenu
+  * recherche 
+  * affichage du résultat de la recherche
+  * rejoindre une chatroom
+  * se déconnecte du site
+
++ BACK
+
+  * stocker : une ip, email, pseudonyme, pw,
+  * tables : user, chatroom,
+  * MongoDB / NodeJS,
 
 **FEATURES ADDITIONNELLES**
 
