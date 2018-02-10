@@ -38,7 +38,7 @@
 
 **FEATURES ADDITIONNELLES**
 
-+ Discord impélmenté lors du match
++ Discord s'éxécute lors du match
 + Versions : anglais, espagnol, suèdois, danois
 + Mise en relation de joueurs qui ne match pas (APRES 30s) chatroom globale
 
