@@ -10,7 +10,7 @@
  * matching 
  * contenu API pendant matching 
  * chat
- * single app page
+ * single page app
 
 **TECH, UX, UI & USER STORY**
 
@@ -64,23 +64,22 @@
 
 **WORKFLOW**
 
-    + Rythme de travail :
-        *  réunion de 10h à 11h maximum
-        * pause 1h
-        * fin de journée 17h
-        * du LUNDI au VENDREDI.
++ Rythme de travail :
+    * début de journée : réunion de 10h à 11h maximum
+    * pause d'1h avec créneau au choix
+    * fin de journée 17h, avant cet horaire nous devons être joignables
+    * tout cela du LUNDI au VENDREDI.
+    * SVP prévenir pour une absence et aussi lorsque vous comptez bosser le weekend !
 
-
-    + SVP veillez à ne pas traiter une question (ie. simplement le fait d’y répondre, de se documenter) plus de : 1/4h - 1/2h au cours du projet.
-
++ SVP ne pas traiter une question (ie. simplement le fait d’y répondre, de se documenter) pendant plus d' 1/4h voire 1/2h au cours du projet. 
 
 **VALIDATION DU MVP _avec Philippe (et Lucie)_**
 
-    +  Fixer un rdv, de préférence les Lundi 12 / Mercredi 13 / Jeudi 14,
-    +  Prioriser les questions avec Philippe.
++ Fixer un rdv, de préférence les Lundi 12 / Mercredi 13 / Jeudi 14,
++ Prioriser les questions avec Philippe.
 
 **NAMING**
 
-    +  Lundi 12.
++ Lundi 12.
 
 **PROCHAIN RDV LE LUNDI 12 APRES LES COURS**
