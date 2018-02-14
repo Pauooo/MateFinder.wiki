@@ -52,6 +52,4 @@ Chaque rectangle blanc représente une vue et les flèches allant d'un rectangle
 
 ## Chatroom
 
-## Modificaion du profil de l'utilisateur
-
-# 
+## Modification du profil de l'utilisateur
