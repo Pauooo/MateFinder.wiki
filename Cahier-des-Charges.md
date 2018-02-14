@@ -32,3 +32,6 @@ Page d'accueil du site
 # Arborescence - Plan du site
 
 Le site MateFinder sera une application web monopage (single-page application) cependant elle aura l'architecture qui suit.
+![schéma de l'architecture](https://github.com/Pauooo/MateFinder/blob/master/docs/architecture.svg)
+
+Chaque rectangle blanc est une vue.
