@@ -35,3 +35,23 @@ Le site MateFinder sera une application web monopage (single-page application) c
 ![schéma de l'architecture](https://github.com/Pauooo/MateFinder/blob/master/docs/architecture.svg)
 
 Chaque rectangle blanc représente une vue et les flèches allant d'un rectangle à un autre seront des actions effectuées par l'utilisateur. 
+
+# Identification
+
+## Création de compte
+
+## Identification
+
+## Mot de passe oublié
+
+# Fonctionnalités
+
+## Recherche d'un partenaire de jeu
+
+## Contenus adapté à la recherche du joueur
+
+## Chatroom
+
+## Modificaion du profil de l'utilisateur
+
+# 
