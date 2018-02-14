@@ -19,11 +19,14 @@ Le public visé est un public de particuliers ayant comme centre d'intérêt les
 # Lexique
 
 * **Utilisateur**
+
 Dans ce document, les termes joueur et utilisateur pourront être utilisés indifféremment afin de désigner l'utilisateur final qui fera la recherche de partenaire.
 
 * **Matching**
 
+
 * **Landing Page** ou **Landing**
+
 Page d'accueil du site
 
 # Arborescence - Plan du site
