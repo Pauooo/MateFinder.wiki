@@ -18,6 +18,21 @@ outils et librairies:
 
 ## Dictionnaire des données
 
+Users
+* id
+* username
+* email
+* password
+* room_id
+* date_signup
+
+Rooms
+* id
+* max_users
+* current_users
+* open
+ 
+
 ## Modèle conceptuel des données
 
 
