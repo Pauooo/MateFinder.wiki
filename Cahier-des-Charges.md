@@ -18,9 +18,9 @@ Le public visé est un public de particuliers ayant comme centre d'intérêt les
 
 ## Lexique
 
-* **Utilisateur**
+* **Utilisateur/User**
 
-Dans ce document, les termes joueur et utilisateur pourront être utilisés indifféremment afin de désigner l'utilisateur final qui fera la recherche de partenaire.
+Dans ce document, les termes utilisateur ou user désigneront l'utilisateur final qui fera la recherche de partenaire.
 
 * **Matching**
 
