@@ -20,7 +20,7 @@ Le public visé est un public de particuliers ayant comme centre d'intérêt les
 
 * **Utilisateur/User**
 
-Dans ce document, les termes utilisateur ou user désigneront l'utilisateur final qui fera la recherche de partenaire.
+Dans ce document, les termes utilisateur ou user désigneront l'utilisateur final qui fera la recherche de partenaire. Il peu s'agir d'une personne seule (_solo_) ou d'un groupe de personne déjà formé (_team_) qui cherche d'autres personnes pour jouer.
 
 * **Matching**
 
@@ -28,6 +28,10 @@ Dans ce document, les termes utilisateur ou user désigneront l'utilisateur fina
 * **Landing Page** ou **Landing**
 
 Page d'accueil du site
+
+* **Format du jeu**
+
+Le format du jeu est le nombre de joueur nécessaire par équipe afin de jouer.
 
 # Arborescence - Plan du site
 
@@ -38,7 +42,7 @@ Chaque rectangle blanc représente une vue et les flèches qui vont d'un rectang
 
 # Identification
 
-La landing est la seule "vue" de l'application où l'utilisateur n'est pas connecté. C'est sur la landing que l'utilisateur va pouvoir être dirigé soit vers l'interface d'identification s'il possède un compte, soit vers l'interface de création de compte s'il n'en possède pas.
+L'ensemble des fonctionnalités de l'application sont accessibles seulement si l'utilisateur est connecté. La landing est la seule "vue" de l'application où l'utilisateur n'a pas besoin d'être connecté et c'est sur la landing qu'il sera dirigé soit vers l'interface d'identification s'il possède un compte, soit vers l'interface de création de compte s'il n'en possède pas.
 
 ### Création de compte
 
@@ -52,15 +56,34 @@ Si ces champs sont correctement remplis, une confirmation de l'inscription s'aff
 
 ### Identification
 
-Lors de l'identification, l'utilisateur devra renseigner son pseudo et son mot de passe. Si les champs sont correctement remplis, l'utilisateur sera redirigé vers l'interface de lancement de la recherche de partenaire de jeu.
-L'utilisateur pourra réinitialiser son mot de passe s'il clique sur "J'ai oublié mon mot de passe" 
+Lors de l'identification, l'utilisateur devra renseigner son pseudo et son mot de passe. Si ces champs sont correctement remplis, l'utilisateur sera redirigé vers l'interface de lancement de la recherche de partenaire de jeu.
+L'utilisateur pourra réinitialiser son mot de passe s'il clique sur "J'ai oublié mon mot de passe". Un e-mail lui sera alors automatiquement envoyé avec un nouveau mot de passe / un lien pour réinitialiser son mot de passe.
 
 # Fonctionnalités
 
+Une fois l'utilisateur connecté, il a accès à l'ensemble des fonctionnalités de l'application web : 
+- recherche de partenaire de jeu, 
+- consultation de contenu en lien avec la recherche effectuée,
+- Modification de son profil,
+- Mise en relation des partenaires via une chatroom.
+
 ## Recherche d'un partenaire de jeu
+
+Cette fonctionnalité permet de mettre en relation des joueurs qui souhaitent jouer à un même jeu selon des critères communs.
+
+Les critères de recherches seront différents si la personne est "solo" ou déjà en "team".
+
+Si l'utilisateur est **solo**, il devra renseigner les champs suivants :
+* Jeu auquel il souhaite jouer : un choix possible dans une liste préétablie,
+* Langue dans laquelle il souhaite jouer : plusieurs choix possibles dans une liste préétablie,
+* Format du jeu : une valeur par défaut sera donner pour chaque jeu, mais l'utilisateur pourra la modifier s'il le souhaite. Par exemple : Counter Strike aura une valeur par défaut de 6 joueurs par équipe, mais si l'utilisateur veux jouer dans une modalité particulière qui accepte des partie à 2 joueurs, il peut redéfinir cette valeur à 2.
+
+Dans le cas où l'utilisateur a déjà une **team**, il devra, en plus de remplir les champs énoncés précédemment, renseigner le nombre de partenaires que la team comporte déjà.
+
+
 
 ## Contenus adapté à la recherche du joueur
 
-## Chatroom
+## Mise en relation des partenaires via une chatroom
 
 ## Modification du profil de l'utilisateur
