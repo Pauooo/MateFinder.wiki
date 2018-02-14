@@ -4,11 +4,12 @@
 
 Besoins :
 - l'utilisateur recherche des partenaires de jeu vidéo en ligne,
-- il souhaite jouer 'dès maintenant', ou dans le futur à un horaire donné.
+- il souhaite jouer 'dès maintenant', `ou dans le futur à un horaire donné.`
+
 
 User story :
 - l'utilisateur arrive sur une landing page dynamique,
-- il peut décider de rechercher un partenaire/une équipe d'emblée, ou simplement parcourir la liste des inscrits,
+- il peut décider de rechercher un partenaire/une équipe d'emblée, `ou simplement parcourir la liste des inscrits,`
 - pendant la recherche, il se voit proposer des posts (type blog) ou du contenu d'actualité (ex: media) en relation avec sa recherche,
 - dès le match, une popup/notif l'avertit du résultat positif de la recherche,
 - il est invité à entrer en relation avec le ou les autres joueurs,
@@ -27,8 +28,9 @@ Enjeux du dev :
 ## Quels seront les technologies utilisées ?
 
 - ReactJS
-- NodeJS ?
-- Wordpress ?
+- NodeJS 
+
+~- Wordpress ?~
 
 ## Avez-vous une idée de l'équipe ?
 
