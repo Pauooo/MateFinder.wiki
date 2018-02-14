@@ -2,7 +2,7 @@
 
 ## Scenarii d'utilisation : user stories
 
-## Fonctionnalités et autorisations : use-cases
+## Fonctionnalités et autorisations : use cases
 
 ## Description de l'interface : wireframes
    
