@@ -16,7 +16,7 @@ Pendant le temps de la recherche des partenaires, le joueur se verra proposer de
 Le public visé est un public de particuliers ayant comme centre d'intérêt les jeux vidéo. 
 
 
-# Lexique
+## Lexique
 
 * **Utilisateur**
 
@@ -34,4 +34,4 @@ Page d'accueil du site
 Le site MateFinder sera une application web monopage (single-page application) cependant elle aura l'architecture qui suit.
 ![schéma de l'architecture](https://github.com/Pauooo/MateFinder/blob/master/docs/architecture.svg)
 
-Chaque rectangle blanc est une vue.
+Chaque rectangle blanc représente une vue.
