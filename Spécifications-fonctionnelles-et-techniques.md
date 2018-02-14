@@ -19,4 +19,4 @@ outils et librairies:
 
 ## Modèle conceptuel des données
 
-    L'architecture logicielle choisie : outils/librairies, organisation des fichiers, ...
+
