@@ -1,6 +1,6 @@
 # Spécifications fonctionnelles
 
-## Scenarii d'utilisation: user stories
+## Scenarii d'utilisation : user stories
 
 ## Fonctionnalités et autorisations : use-cases
 
