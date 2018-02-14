@@ -8,6 +8,7 @@
    
 ## Les règles de gestion
 
+* Un utilisateur ne peut pas faire deux recherches en même temps
 
 # Spécifications techniques
 
