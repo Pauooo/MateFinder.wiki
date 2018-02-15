@@ -24,7 +24,7 @@
 ### Front
 
 * Techno principale : **ReactJS**
-* **Redux** (Gestion du state/Middleware)
+* **Redux** (Gestion de state/Middleware)
 * **React-Router** (Gestion des vues)
 * **Socket.io-client** (pour l'échange avec le Back)
 
