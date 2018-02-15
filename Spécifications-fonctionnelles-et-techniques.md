@@ -43,7 +43,7 @@ Messages
 Games
 * id
 * name
-* min_player
+* min_players
 * max_players
 
 ## Modèle conceptuel des données
