@@ -82,8 +82,13 @@ Par exemple, pour le jeu Counter Strike un joueur aura le choix entre les format
 
 Dans le cas où l'utilisateur a déjà une **team**, il devra, en plus de remplir les champs énoncés précédemment, renseigner le nombre de partenaires que la team comporte déjà.
 
+L'utilisateur ne peut pas faire plusieurs recherches simultanées, par contre il peut annuler une recherche de partenaire en cours pour en faire une autre.
 
 ## Contenus adapté à la recherche du joueur
+
+Pendant que la recherche de partenaire se fait, du contenu en lien avec les critères (jeu et langue) de la recherche de partenaire s'affichera afin de faire patienter l'utilisateur. 
+Ce contenu sera du contenu récupéré de différentes sources telles que : 
+* www.igdb.com
 
 ## Mise en relation des partenaires via une chatroom
 
