@@ -31,6 +31,14 @@ Rooms
 * max_users
 * current_users
 * open
+
+Meesages
+* id
+* user_id
+* room_id
+* message
+* date
+* ip_address
  
 
 ## Modèle conceptuel des données
