@@ -23,7 +23,7 @@ Users
 * username
 * email
 * password
-* room_id
+* room_id : par défaut -1 car pas dans une room, une fois qu'il est mis dans une room : entier positif
 * date_signup
 
 Rooms
@@ -32,7 +32,7 @@ Rooms
 * current_users
 * open
 
-Meesages
+Messages
 * id
 * user_id
 * room_id
