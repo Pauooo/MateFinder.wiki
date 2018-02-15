@@ -36,3 +36,5 @@ Sprints du lundi au lundi
 
 * 12/03/2018
 * 13/03/2018
+
+## Présentation du projet : 14/03
