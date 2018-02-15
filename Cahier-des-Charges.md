@@ -76,7 +76,7 @@ Les critères de recherches seront différents si la personne est "solo" ou déj
 Si l'utilisateur est **solo**, il devra renseigner les champs suivants :
 * Jeu auquel il souhaite jouer : un choix possible dans une liste préétablie,
 * Langue dans laquelle il souhaite jouer : plusieurs choix possibles dans une liste préétablie,
-* Format du jeu : une valeur par défaut sera donner pour chaque jeu, mais l'utilisateur pourra la modifier s'il le souhaite. Par exemple : Counter Strike aura une valeur par défaut de 6 joueurs par équipe, mais si l'utilisateur veux jouer dans une modalité particulière qui accepte des partie à 2 joueurs, il peut redéfinir cette valeur à 2.
+* Format du jeu : une valeur par défaut sera donné pour chaque jeu, mais l'utilisateur pourra la modifier s'il le souhaite. Par exemple : Counter Strike aura une valeur par défaut de 6 joueurs par équipe, mais si l'utilisateur veut jouer dans une modalité particulière qui accepte des partie à 2 joueurs, il peut redéfinir cette valeur à 2.
 
 Dans le cas où l'utilisateur a déjà une **team**, il devra, en plus de remplir les champs énoncés précédemment, renseigner le nombre de partenaires que la team comporte déjà.
 
