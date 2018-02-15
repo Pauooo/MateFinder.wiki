@@ -38,7 +38,6 @@ Le format du jeu est le nombre de joueur nécessaire par équipe afin de jouer.
 Le site MateFinder sera une application web monopage (single-page application) cependant elle aura l'architecture qui suit.
 ![schéma de l'architecture](https://github.com/Pauooo/MateFinder/blob/master/docs/Architecture.svg)
 
-Chaque rectangle blanc représente une vue et les flèches qui vont d'un rectangle à un autre seront des actions effectuées par l'utilisateur. 
 
 # Identification
 
