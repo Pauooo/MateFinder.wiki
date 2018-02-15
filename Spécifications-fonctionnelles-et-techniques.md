@@ -40,6 +40,11 @@ Messages
 * date
 * ip_address
  
+Games
+* id
+* name
+* min_player
+* max_players
 
 ## Modèle conceptuel des données
 
