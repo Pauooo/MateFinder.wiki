@@ -87,8 +87,11 @@ L'utilisateur ne peut pas faire plusieurs recherches simultanées, par contre il
 ## Contenus adapté à la recherche du joueur
 
 Pendant que la recherche de partenaire se fait, du contenu en lien avec les critères (jeu et langue) de la recherche de partenaire s'affichera afin de faire patienter l'utilisateur. 
-Ce contenu sera du contenu récupéré de différentes sources telles que : 
+Ce contenu sera récupéré de différentes sources telles que : 
 * www.igdb.com
+* http://fr.ign.com/
+* http://www.huffingtonpost.fr/news/jeux-video/
+
 
 ## Mise en relation des partenaires via une chatroom
 
