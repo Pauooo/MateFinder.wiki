@@ -14,7 +14,19 @@
 
 ## Technologies utilisées
 
-outils et librairies: 
+### Back
+
+* Techno principale : **NodeJS**
+* **ExpressJS** (pour faciliter l'utilisation de NodeJS)
+* **Socket.io** (pour l'échange avec le Front)
+* **MongoDB** (Base De Données)
+
+### Front
+
+* Techno principale : **ReactJS**
+* **Redux** (Gestion du state/Middleware)
+* **React-Router** (Gestion des vues)
+* **Socket.io-client** (pour l'échange avec le Back)
 
 ## Dictionnaire des données
 
