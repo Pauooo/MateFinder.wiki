@@ -18,33 +18,31 @@ outils et librairies:
 
 ## Dictionnaire des données
 
-Users
-* id
-* username
-* email
-* password
-* room_id : par défaut -1 car pas dans une room, une fois qu'il est mis dans une room : entier positif
-* date_signup
-
-Rooms
-* id
-* max_users
-* current_users
-* open
-
-Messages
-* id
-* user_id
-* room_id
-* message
-* date
-* ip_address
- 
-Games
-* id
-* name
-* min_players
-* max_players
+| Name    |     Type     |   Default      | Other |
+| ------------- | -------------   | --------- | --------- |
+| **Users**       |          |         |  |
+| id     | *int* |  | Auto-increment |
+| username | *VARCHAR(255)* |  |  |
+| email | *VARCHAR(255)* |  |  |
+| password | *VARCHAR(255)* |  |  |
+| room_id | *int* | -1 |  |
+| date_signup | *DATE* | current date |  |
+| **Rooms** |  |  |  |
+| id | *int* |  | Auto-increment |
+| max_user | *int* |  |  |
+| current_user | *int* |  |  |
+| open | *bool* | true |  |
+| **Messages** |  |  |  |
+| id | *int* |  | Auto-increment |
+| user_id | *int* |  |  |
+| room_id | *int* |  |  |
+| message | *VARCHAR(255)* |  |  |
+| date | *DATE* | current date |  |
+| ip_address | *int* |  |  |
+| **Games** |  |  |  |
+| id | *int* |  | Auto-increment |
+| name | *VARCHAR(255)* |  |  |
+| formats | *VARCHAR(255)* |  |  | |
 
 ## Modèle conceptuel des données
 
