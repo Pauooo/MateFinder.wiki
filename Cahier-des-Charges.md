@@ -66,6 +66,8 @@ Une fois l'utilisateur connecté, il a accès à l'ensemble des fonctionnalités
 - Modification de son profil,
 - Mise en relation des partenaires via une chatroom.
 
+Ces fonctionnalités sont accessibles grâce à un menu qui est présent quelque soit la vue où se trouve l'utilisateur connecté.
+
 ## Recherche d'un partenaire de jeu
 
 Cette fonctionnalité permet de mettre en relation des joueurs qui souhaitent jouer à un même jeu selon des critères communs.
@@ -75,7 +77,8 @@ Les critères de recherches seront différents si la personne est "solo" ou déj
 Si l'utilisateur est **solo**, il devra renseigner les champs suivants :
 * Jeu auquel il souhaite jouer : un choix possible dans une liste préétablie,
 * Langue dans laquelle il souhaite jouer : plusieurs choix possibles dans une liste préétablie,
-* Format du jeu : une valeur par défaut sera donné pour chaque jeu, mais l'utilisateur pourra la modifier s'il le souhaite. Par exemple : Counter Strike aura une valeur par défaut de 6 joueurs par équipe, mais si l'utilisateur veut jouer dans une modalité particulière qui accepte des partie à 2 joueurs, il peut redéfinir cette valeur à 2.
+* Format du jeu : par défaut, le format aura pour valeur _"peu importe, je souhaite jouer!"_
+une valeur par défaut sera donné pour chaque jeu, mais l'utilisateur pourra la modifier s'il le souhaite. Par exemple : Counter Strike aura une valeur par défaut de 6 joueurs par équipe, mais si l'utilisateur veut jouer dans une modalité particulière qui accepte des partie à 2 joueurs, il peut redéfinir cette valeur à 2.
 
 Dans le cas où l'utilisateur a déjà une **team**, il devra, en plus de remplir les champs énoncés précédemment, renseigner le nombre de partenaires que la team comporte déjà.
 
