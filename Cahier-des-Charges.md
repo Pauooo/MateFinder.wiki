@@ -99,11 +99,15 @@ Une fois la recherche de partenaire terminée, l'utilisateur reçoit une notific
 Elle peut être de deux type. 
 
 * **Partenaire(s) trouvé(s)**
-Dans le cas d'une recherche avec succès, le message de notification affiche un lien vers une chatroom où les partenaires mis en relations pourront se parler pour jouer ensemble.
+Dans le cas d'une recherche avec succès, le message de notification affichera un lien vers une chatroom où les partenaires mis en relations pourront se parler pour jouer ensemble.
 
 * **Pas de partenaire(s) trouvé(s)**
 Dans le cas d'une recherche sans succès, le message de notification propose à l'utilisateur de relancer une recherche tout en lui conseillant d'être le moins restrictif possible dans ses critères afin d'avoir plus de chances de succès.
 
 ## Modification du profil de l'utilisateur
 
-Tout utilisateur connecté peut modifier son profil
+Tout utilisateur connecté peut accéder à son profil via le menu de navigation et le modifier.
+Il pourra modifier : 
+* son pseudo, 
+* son e-mail
+* son mot de passe
