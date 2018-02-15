@@ -95,4 +95,13 @@ Ce contenu sera récupéré de différentes sources telles que :
 
 ## Mise en relation des partenaires via une chatroom
 
+Une fois la recherche de partenaire terminée, l'utilisateur reçoit une notification. 
+Elle peut être de deux type. 
+
+* **Partenaire(s) trouvé(s)**
+
+
+
+* **Pas de partenaire(s) trouvé(s)**
+
 ## Modification du profil de l'utilisateur
