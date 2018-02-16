@@ -6,6 +6,7 @@
 
 ## Description de l'interface : wireframes
 * version beta 0.1
+[premier modèle](https://github.com/Pauooo/MateFinder/blob/master/MF-coloredframes-v0.png)
    
 
 ## Les règles de gestion
