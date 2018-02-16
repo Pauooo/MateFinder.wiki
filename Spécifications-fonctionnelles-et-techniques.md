@@ -17,14 +17,13 @@
 * En tant qu'utilisateur non connecté si j'ai cliqué sur "sign-in" et que je ne me souviens pas de mon mot de passe, j'ai besoin d'un formulaire où renseigner mon e-mail pour qu'un nouveau mot de passe me soit envoyé.
 
 
-
 ### Navigation générale
-
 
 * En tant qu'utilisateur connecté, je suis par défaut sur la page de recherche de partenaire.
 * En tant qu'utilisateur connecté, je peux accéder à mon profil grâce à "mon compte" via le menu de navigation.
 * En tant qu'utilisateur connecté, je peux me déconnecter grâce à "me déconnecter" du menu de navigation.
-
+* En tant qu'utilisateur connecté, je peux accéder aux mentions légales grâce au lien en bas d'écran.
+* En tant qu'utilisateur connecté, je peux accéder au contact grâce au lien en bas d'écran.
 
 * En tant qu'utilisateur non connecté si j'ai cliqué sur "sign-in", j'ai besoin d'un formulaire d'identification de compte afin de m'identifier.
 
