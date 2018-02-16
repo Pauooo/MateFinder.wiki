@@ -104,11 +104,6 @@
 | name | *VARCHAR(255)* |  |  |
 | formats | *VARCHAR(255)* |  |  | |
 
-## Modèle conceptuel des données
-
-
-![MCD - MateFinder](https://github.com/Pauooo/MateFinder/blob/master/docs/MCD%20-%20MateFinder.svg)
-
 ## Diagramme de Classe
 
 ![DiagrammeClasse](https://github.com/Pauooo/MateFinder/blob/master/docs/DiagrammeClasse.svg)
