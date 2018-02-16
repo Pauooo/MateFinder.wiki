@@ -4,43 +4,43 @@
 
 ### Accueil/Landing
 
-* En tant qu'utilisateur non connecté j'ai besoin de deux boutons "sign-up"/"sign-in" afin de pouvoir choisir si je m'identifie ou si je crée un compte.
+* En tant qu'utilisateur non connecté, j'ai besoin de deux boutons "sign-up"/"sign-in" afin de pouvoir choisir si je m'identifie ou si je crée un compte.
 
 ### Identification
 
-* En tant qu'utilisateur non connecté si j'ai cliqué sur "sign-up", j'ai besoin d'un formulaire de création de compte afin de me créer un compte.
+* En tant qu'utilisateur non connecté, si j'ai cliqué sur "sign-up", j'ai besoin d'un formulaire de création de compte afin de me créer un compte.
 
 * En tant qu'utilisateur non connecté, si j'ai rempli correctement et validé le formulaire de création de compte, j'ai besoin d'une confirmation de création de compte.
 
-* En tant qu'utilisateur non connecté si j'ai cliqué sur "sign-in", j'ai besoin d'un formulaire d'identification afin de m'identifier.
+* En tant qu'utilisateur non connecté, si j'ai cliqué sur "sign-in", j'ai besoin d'un formulaire d'identification afin de m'identifier.
 
-* En tant qu'utilisateur non connecté si j'ai cliqué sur "sign-in" et que je ne me souviens pas de mon mot de passe, j'ai besoin d'un formulaire où renseigner mon e-mail pour qu'un nouveau mot de passe me soit envoyé.
+* En tant qu'utilisateur non connecté, si j'ai cliqué sur "sign-in" et que je ne me souviens plus de mon mot de passe, j'ai besoin d'un formulaire où renseigner mon e-mail pour qu'un nouveau mot de passe me soit envoyé.
 
 
 ### Navigation générale
 
-* En tant qu'utilisateur connecté, je suis par défaut sur la page de recherche de partenaire.
+* En tant qu'utilisateur connecté, j'arrive par défaut sur la page de recherche de partenaire.
 * En tant qu'utilisateur connecté, je peux accéder à mon profil grâce à "mon compte" du menu de navigation.
 * En tant qu'utilisateur connecté, je peux me déconnecter grâce à "me déconnecter" du menu de navigation.
-* En tant qu'utilisateur connecté, je peux accéder aux mentions légales grâce au lien en bas d'écran.
-* En tant qu'utilisateur connecté, je peux accéder au contact grâce au lien en bas d'écran.
+* En tant qu'utilisateur connecté, je peux accéder aux mentions légales grâce au lien situé en bas de l'écran.
+* En tant qu'utilisateur connecté, je peux accéder au contact grâce au lien situé en bas de l'écran.
 
 ### Recherche de partenaires
 
-* En tant qu'utilisateur connecté, j'ai besoin de d'un bouton switch afin de choisir si je suis "solo" ou en "team".
-* En tant qu'utilisateur connecté "solo" ou "team", j'ai besoin d'un formulaire pour préciser ma recherche de partenaire en fonction de la langue, du jeu et du format de jeu.
-* En tant qu'utilisateur connecté, une fois ma recherche soumise j'ai besoin d'un loader pour me signifier que ma recherche est en cours.
-* En tant qu'utilisateur connecté, une fois ma recherche soumise j'ai besoin d'un bouton "annuler la recherche" afin de pouvoir annuler ma recherche si je le souhaite.
+* En tant qu'utilisateur connecté, j'ai besoin d'un bouton de switch afin de choisir si je suis "solo" ou en "team".
+* En tant qu'utilisateur connecté, "solo" ou "team", j'ai besoin d'un formulaire pour préciser ma recherche de partenaire en fonction de la langue, du jeu et du format de jeu.
+* En tant qu'utilisateur connecté, une fois ma recherche soumise, j'ai besoin d'un loader pour me signifier que ma recherche est en cours.
+* En tant qu'utilisateur connecté, une fois ma recherche soumise, j'ai besoin d'un bouton "annuler la recherche" afin de pouvoir annuler ma recherche si je le souhaite.
 * En tant qu'utilisateur connecté, une fois ma recherche soumise, du contenu en lien avec ma recherche m'est proposé en dessous du loader.
 * En tant qu'utilisateur connecté, une fois ma recherche terminée, j'ai besoin de recevoir une alerte (toast) qui me notifie la fin de recherche.
 
 ### Notification de fin de recherche
 
-* En tant qu'utilisateur connecté, si ma recherche a aboutit sur la rencontre de partenaires, je choisi d'accepter ou non d'être mis en lien avec les autres partenaires de jeu trouvés : 
+* En tant qu'utilisateur connecté, si ma recherche a abouti sur la rencontre de partenaires, je choisi d'accepter ou non d'être mis en lien avec les autres partenaires de jeu trouvés : 
      * si j'accepte : dans la même boite de dialogue, je peux voir en temps réel si les autres partenaires acceptent d'être mis en relation. 
-     * si je n'accepte pas (si je clique sur non ou que le temps maximal de temps c'est écoulé) : je suis redirigé sur la vue de recherche et les autres partenaires sont notifiés que la recherche de partenaire reprend dû à un desistement.
+     * si je n'accepte pas (si je clique sur non ou que le temps maximal de temps s'est écoulé) : je suis redirigé sur la vue de recherche et les autres partenaires sont notifiés que la recherche de partenaire reprend dû à un désistement.
 
-* En tant qu'utilisateur connecté, si ma recherche n'a aboutit sur aucune rencontre de partenaires, la notification me propose de relancer une recherche avec des critères moins stricts.
+* En tant qu'utilisateur connecté, si ma recherche n'a abouti sur aucune rencontre de partenaires, la notification me propose de relancer une recherche avec des critères moins stricts.
 
 ### Mise en relation des partenaires
 * En tant qu'utilisateur connecté et qui a accepté la mise en relation avec les partenaires de jeu trouvés, si tous les partenaires de jeu acceptent l'invitation à rejoindre une chatroom, l'ensemble des utilisateurs seront simultanément redirigés vers la chatroom.
