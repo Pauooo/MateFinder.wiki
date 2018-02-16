@@ -28,7 +28,7 @@
 * **ExpressJS** (pour faciliter l'utilisation de NodeJS)
 * **Socket.io** (pour l'échange avec le Front)
 * **MongoDB** (Base De Données)
-
+* https://nodemailer.com/about/
 ### Front
 
 * Techno principale : **ReactJS**
