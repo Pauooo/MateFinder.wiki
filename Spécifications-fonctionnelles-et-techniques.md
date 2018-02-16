@@ -108,3 +108,7 @@
 
 
 ![MCD - MateFinder](https://github.com/Pauooo/MateFinder/blob/master/docs/MCD%20-%20MateFinder.svg)
+
+## Diagramme de Classe
+
+![DiagrammeClasse](https://github.com/Pauooo/MateFinder/blob/master/docs/DiagrammeClasse.svg)
