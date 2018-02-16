@@ -5,7 +5,9 @@
 ## Fonctionnalités et autorisations : use cases
 
 ## Description de l'interface : wireframes
+* version beta 0.1
    
+
 ## Les règles de gestion
 
 * Un utilisateur ne peut pas faire deux recherches en même temps
