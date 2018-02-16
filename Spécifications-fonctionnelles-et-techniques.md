@@ -2,6 +2,11 @@
 
 ## Scenarii d'utilisation : user stories
 
+### Accueil/Landing
+* En tant qu'utilisateur non connecté j'ai besoin de deux boutons "sign-up"/"sign-in" afin de pouvoir choisir si je m'identifie ou si je crée un compte.
+
+* En tant qu'utilisateur non connecté si j'ai cliqué sur "sign-up", j'ai besoin d'un formulaire de création de compte afin de me je crée un compte.
+
 ## Fonctionnalités et autorisations : use cases
 
 ## Description de l'interface : wireframes
