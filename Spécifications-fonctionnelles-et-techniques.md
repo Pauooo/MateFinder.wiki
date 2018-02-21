@@ -76,6 +76,8 @@
 * **React-Router** (Gestion des vues)
 * **Socket.io-client** (pour l'échange avec le Back)
 
+### Authentification
+[Dépendances et autre](https://github.com/Pauooo/MateFinder/wiki/Authentification-Notes)
 ## Dictionnaire des données
 
 | Name    |     Type     |   Default      | Other |
