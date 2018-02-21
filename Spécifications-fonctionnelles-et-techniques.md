@@ -50,9 +50,19 @@
 [premier modèle](https://github.com/Pauooo/MateFinder/blob/master/MF-coloredframes-v0.png)
    
 
-## Les règles de gestion
+## Charte graphique
 
-* Un utilisateur ne peut pas faire deux recherches en même temps
+*Grey* - N50 - #C1C7D0
+
+*Yellow* - Y200 - #FFC400
+
+*Purple Grey* - N400 - #505F79
+
+*White* - N0 - #FFF
+
+Ombre : c'est le noir par défaut, seule l'opacité vari
+
+
 
 ## Questions techniques d'importance 
 
