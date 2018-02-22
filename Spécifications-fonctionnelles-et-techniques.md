@@ -52,6 +52,8 @@
 
 ## Charte graphique
 
+* **Colors**
+
 *Grey* - N50 - #C1C7D0
 
 *Yellow* - Y200 - #FFC400
@@ -62,7 +64,13 @@
 
 Ombre : c'est le noir par défaut, seule l'opacité vari
 
+* **Fonts**
 
+du + au - gros :
+- Maiden Crimes
+- Roboto Slab
+- Montserrat
+les 3 sont libres de droit (enfin pas la première en cas de commercialisation)
 
 ## Questions techniques d'importance 
 
