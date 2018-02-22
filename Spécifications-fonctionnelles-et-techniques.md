@@ -86,6 +86,7 @@ les 3 sont libres de droit (enfin pas la première en cas de commercialisation)
 * **ExpressJS** (pour faciliter l'utilisation de NodeJS)
 * **Socket.io** (pour l'échange avec le Front)
 * **MongoDB** (Base De Données)
+* **Mongoose** (simplification de MongoDB)
 * https://nodemailer.com/about/
 ### Front
 
