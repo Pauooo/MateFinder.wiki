@@ -18,11 +18,11 @@ Sprints du lundi au lundi
 
 ## Sprint 2
 
-* 26/02/2018
-* 27/02/2018
-* 28/02/2018
-* 1/03/2018
-* 2/03/2018
+* (26/02/2018)[https://github.com/Pauooo/MateFinder/wiki/26-f%C3%A9vrier-2018]
+* (27/02/2018)[https://github.com/Pauooo/MateFinder/wiki/27-f%C3%A9vrier-2018]
+* (28/02/2018)[https://github.com/Pauooo/MateFinder/wiki/28-f%C3%A9vrier-2018]
+* (1/03/2018)[https://github.com/Pauooo/MateFinder/wiki/26-f%C3%A9vrier-2018]
+* (2/03/2018)[https://github.com/Pauooo/MateFinder/wiki/26-f%C3%A9vrier-2018]
 
 ## Sprint 3
 
