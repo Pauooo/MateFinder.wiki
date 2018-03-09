@@ -29,7 +29,7 @@ Sprints du lundi au lundi
 * [5/03/2018](https://github.com/Pauooo/MateFinder/wiki/5-mars-2018)
 * [6/03/2018](https://github.com/Pauooo/MateFinder/wiki/6-mars-2018)
 * [7/03/2018](https://github.com/Pauooo/MateFinder/wiki/7-mars-2018)
-* [8/03/2018](https://github.com/Pauooo/MateFinder/wiki/8-mars-2018)
+* [8/03/2018](https://github.com/Pauooo/MateFinder/wiki/8-mars--2018)
 * [9/03/2018](https://github.com/Pauooo/MateFinder/wiki/9-mars-2018)
 
 ## Tests et fin de projet 
